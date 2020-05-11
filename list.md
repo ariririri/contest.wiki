@@ -1,5 +1,6 @@
-# 一次元
-[None] * N
 
-# 二次元
+配列の初期化
+```python
+[None] * N
 [[None] * N for _ in range(N)]
+```
